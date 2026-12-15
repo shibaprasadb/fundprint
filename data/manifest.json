@@ -2,13 +2,13 @@
   "benchmark": {
     "amfi_code": 120716,
     "source": "https://api.mfapi.in/mf/120716",
-    "fetched_at": "2026-12-14T17:47:11+00:00",
-    "rows": 3431,
-    "latest_date": "2026-12-11"
+    "fetched_at": "2026-12-15T21:56:15+00:00",
+    "rows": 3432,
+    "latest_date": "2026-12-14"
   },
   "scheme_categories": {
     "source": "https://portal.amfiindia.com/spages/NAVAll.txt",
-    "fetched_at": "2026-12-14T17:47:11+00:00",
-    "rows": 18361
+    "fetched_at": "2026-12-15T21:56:15+00:00",
+    "rows": 18369
   }
 }
